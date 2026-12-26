@@ -1,3 +1,7 @@
+<img width="1536" height="416" alt="LinSentry Penguen Kalkanı Logosu" src="https://github.com/user-attachments/assets/ec83f80f-9eba-4e92-9899-028819cdb3f4" />
+
+
+
 # 🔐 LinSentry — Linux Privilege Escalation Audit Tool
 
 Linux sistemlerde **yetki yükseltme (Privilege Escalation)** risklerini hızlı ve güvenli şekilde analiz etmek için geliştirilmiş hafif bir denetim aracıdır.
